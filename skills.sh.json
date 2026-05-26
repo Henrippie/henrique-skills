@@ -1,0 +1,30 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Marketing & Vendas",
+      "description": "Skills para crescimento, prospecção e fechamento de vendas com IA aplicada ao mercado brasileiro.",
+      "skills": [
+        "marketing-digital",
+        "sdr-vendas",
+        "copywriting-persuasao"
+      ]
+    },
+    {
+      "title": "Infoprodutos & Mentoria",
+      "description": "Skills para criar, lançar e escalar produtos digitais, mentorias e funis de ascensão.",
+      "skills": [
+        "produto-ativacao",
+        "ai-mentorias"
+      ]
+    },
+    {
+      "title": "Automação & IA",
+      "description": "Skills para conectar Claude ao WhatsApp, Instagram e automatizar operações comerciais.",
+      "skills": [
+        "whatsapp-automacao"
+      ]
+    }
+  ]
+}
